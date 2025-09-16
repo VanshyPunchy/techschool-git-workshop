@@ -5,11 +5,13 @@
  */
 
 export const greeting = (firstname: string, lastname: string) => {
-  console.log(`Hei hei ${firstname} ${lastname}`);
+  console.log(`Hello ${firstname} ${lastname}`);
 };
 
 const people = [
+  { firstname: "Arne", lastname: "Arnesen" },
   { firstname: "Magnus", lastname: "Magnusson" },
+  { firstname: "Siri", lastname: "Sirisen" },
   { firstname: "Stefan", lastname: "Stefanson" },
 ];
 
